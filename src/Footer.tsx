@@ -22,6 +22,7 @@ function Footer() {
   <a href="https://x.com/campuscare_hc?s=11" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
   <a href="https://www.linkedin.com/company/campuscare-health-club/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
   <a href="https://www.tiktok.com/@campuscarehealthclub" target="_blank" rel="noopener noreferrer" aria-label="TikTok">♪</a>
+  <a href="https://www.youtube.com/@campuscarehealthclub" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
 </div>
         </div>
 

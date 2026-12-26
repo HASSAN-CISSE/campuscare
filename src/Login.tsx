@@ -2,7 +2,7 @@ import { useState } from "react";
 import { HeartPulse, Dumbbell, Users, Trophy, Mail, Lock, Eye, EyeOff, GraduationCap, Handshake, Megaphone } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
 import { FaApple } from "react-icons/fa";
-import photo from "./assets/login-students.png";
+import loginStudents from "./assets/login-students.png";
 import "./Login.css";
 
 function Login() {
@@ -12,7 +12,7 @@ function Login() {
     <main className="login">
       <section className="login-left">
         <a href="#home" className="logo">Campus<span>Care</span></a>
-        <img src={photo} alt="CampusCare students" />
+        <img src={loginStudents} alt="CampusCare students" />
         <h2>Your health.<br />Your campus.<br /><span>Our community.</span></h2>
         <p>Join a vibrant student community for health education, fitness, wellness and meaningful campus engagement.</p>
         <div className="row">
