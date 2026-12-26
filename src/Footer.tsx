@@ -16,14 +16,13 @@ function Footer() {
             through health education, wellness
             activities and meaningful engagement.
           </p>
-
-          <div className="footer-socials">
-            <a href="#">◎</a>
-            <a href="#">f</a>
-            <a href="#">𝕏</a>
-            <a href="#">in</a>
-            <a href="#">▶</a>
-          </div>
+<div className="footer-socials">
+  <a href="https://www.instagram.com/campuscare_healthclub" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
+  <a href="https://www.facebook.com/share/1ATvz6iM3o/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+  <a href="https://x.com/campuscare_hc?s=11" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+  <a href="https://www.linkedin.com/company/campuscare-health-club/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+  <a href="https://www.tiktok.com/@campuscarehealthclub" target="_blank" rel="noopener noreferrer" aria-label="TikTok">♪</a>
+</div>
         </div>
 
         {/* Explore */}
