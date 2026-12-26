@@ -1,0 +1,91 @@
+
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  transition: background 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* ==============================
+   LIGHT THEME
+============================== */
+
+.app.light {
+  background: #ffffff;
+  color: #12372a;
+}
+
+/* ==============================
+   DARK THEME
+============================== */
+
+.app.dark {
+  background: #111827;
+  color: #f9fafb;
+}
+
+/* ==============================
+   DARK THEME SECTIONS
+============================== */
+
+.app.dark section {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+.app.dark h1,
+.app.dark h2,
+.app.dark h3,
+.app.dark p {
+  color: inherit;
+}
+
+.app.dark footer {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ==============================
+   LINKS
+============================== */
+
+a {
+  transition: 0.3s ease;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+  .app {
+    width: 100%;
+  }
+}

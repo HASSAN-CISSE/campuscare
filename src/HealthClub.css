@@ -1,0 +1,8 @@
+.club { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; align-items: center; margin: 40px 5%; text-align: left; }
+.club img { width: 100%; border-radius: 24px; }
+.club-tag { padding: 8px 14px; border-radius: 999px; background: #e3f5dc; font-weight: 700; font-size: 13px; }
+.club h2 { font-size: 32px; line-height: 1.2; color: #06331c; }
+.club h2 span { color: #0b8a1c; }
+.club ul { list-style: none; padding: 0; }
+.club li { display: flex; gap: 10px; margin-bottom: 14px; }
+.club li svg { flex-shrink: 0; color: #0b8a1c; }

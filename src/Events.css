@@ -1,0 +1,11 @@
+.events { display: grid; grid-template-columns: 1fr 2.4fr; gap: 28px; align-items: center; padding: 40px 5%; background: #eef9ea; text-align: left; color: #06331c; }
+.events h2 { font-size: 34px; line-height: 1.15; margin: 14px 0; color: #06331c; }
+.events a { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 99px; background: #08780f; color: white; font-weight: 700; text-decoration: none; }
+.events-tag { display: inline-block; padding: 6px 14px; border-radius: 99px; background: #dcf3d3; font-weight: 700; font-size: 13px; }
+.events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px; }
+.events article { overflow: hidden; border-radius: 16px; background: white; box-shadow: 0 8px 20px #06331c1a; }
+.events img { display: block; width: 100%; }
+.events article div { padding: 14px; }
+.events h3 { font-size: 16px; margin: 6px 0; }
+.events article p { display: flex; align-items: center; gap: 6px; margin: 4px 0; font-size: 14px; }
+@media (max-width: 800px) { .events { grid-template-columns: 1fr; } }

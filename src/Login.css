@@ -1,0 +1,46 @@
+.login { display: grid; grid-template-columns: 45% 55%; min-height: 100vh; text-align: center; }
+
+.login-left { position: relative; overflow: hidden; background: #053b17; color: white; padding: 0 0 100px; text-align: left; clip-path: ellipse(100% 100% at 0% 45%); }
+.login-left img { display: block; width: 100%; margin: 0; mask-image: linear-gradient(black 70%, transparent); }
+.login-left h2 { font-size: 40px; line-height: 1.15; margin: 16px 0; color: white; }
+.login-left > :not(img) { margin-left: 40px; margin-right: 14%; }
+.login-left::after { content: ""; position: absolute; left: -20%; bottom: -90px; width: 100%; height: 150px; border-radius: 50%; background: #8cf04a; transform: rotate(8deg); }
+
+.login .logo { font-size: 32px; font-weight: 800; color: white; text-decoration: none; }
+.login-left > .logo { position: absolute; top: 20px; left: 0; z-index: 1; }
+.login .logo.dark { color: #06331c; }
+.login .logo span, .login-left h2 span { color: #8cf04a; }
+.login .logo.dark span { color: #0b8a1c; }
+
+.login .row { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; text-align: center; }
+.login .row div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+
+.login-right { display: grid; place-items: center; padding: 24px; background: linear-gradient(135deg, transparent 0 68%, #cdeec0 68% 74%, transparent 74% 77%, #e2f6da 77% 87%, transparent 87%), linear-gradient(135deg, #e2f6da 0 6%, transparent 6% 9%, #cdeec0 9% 12%, transparent 12%), #f8fcf7; }
+
+.login .card { width: 100%; max-width: 440px; box-sizing: border-box; padding: 32px; border-radius: 24px; border: 1px solid #e5f2e0; background: white; box-shadow: 0 24px 60px rgba(6, 83, 23, 0.16); animation: rise 0.6s ease; }
+.login .card small { display: inline-block; background: #e3f5dc; padding: 4px 12px; border-radius: 99px; }
+.login .card h1 { margin: 10px 0 0; font-size: 32px; color: #06331c; }
+.login .card a { color: #08780f; font-weight: 700; text-decoration: none; }
+
+.login .field { display: flex; align-items: center; gap: 10px; border: 1px solid #d5ddd5; border-radius: 12px; padding: 12px; margin-bottom: 12px; }
+.login .field:focus-within { border-color: #08780f; }
+.login .field input { flex: 1; min-width: 0; border: 0; outline: 0; font-size: 15px; background: white; }
+.login .field button { border: 0; background: none; cursor: pointer; }
+.login .between { display: flex; justify-content: space-between; font-size: 14px; }
+
+.login .submit { width: 100%; margin-top: 16px; padding: 14px; border: 0; border-radius: 12px; background: linear-gradient(90deg, #05521a, #0b8a1c); color: white; font-weight: 700; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; }
+.login .submit:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(11, 138, 28, 0.3); }
+
+.login .social { display: flex; gap: 12px; }
+.login .social button { flex: 1; display: flex; justify-content: center; align-items: center; gap: 8px; padding: 10px; border: 1px solid #d5ddd5; border-radius: 12px; background: white; font-weight: 700; cursor: pointer; }
+.login .social button:hover { border-color: #0b8a1c; background: #f4faf2; }
+
+.login .roles { background: #f0f9ec; border-radius: 16px; padding: 12px; color: #06331c; }
+.login .roles svg { color: #08780f; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+
+@media (max-width: 800px) {
+  .login { grid-template-columns: 1fr; }
+  .login-left { clip-path: none; }
+}

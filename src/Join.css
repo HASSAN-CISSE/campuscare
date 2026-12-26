@@ -1,0 +1,11 @@
+.join-banner { display: grid; grid-template-columns: 1fr 1fr; margin: 30px 4%; border-radius: 24px; overflow: hidden; background: #06531a; color: white; text-align: left; }
+.join-banner img { width: 100%; height: 100%; object-fit: cover; }
+.join-banner > div { padding: 28px; }
+.join-banner h2 { font-size: 32px; line-height: 1.2; color: white; margin: 14px 0; }
+.join-banner em { font-style: normal; color: #a6f54a; }
+.join-tag { display: inline-block; padding: 5px 12px; border-radius: 99px; background: #0b8a1c; font-weight: 700; font-size: 13px; }
+.join-banner ul { display: flex; flex-wrap: wrap; gap: 14px; list-style: none; padding: 0; font-size: 13px; }
+.join-banner li { display: flex; align-items: center; gap: 8px; flex: 1 1 150px; }
+.join-banner li svg { flex-shrink: 0; }
+.join-banner a { display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border-radius: 99px; background: #a6f54a; color: #06331c; font-weight: 700; text-decoration: none; }
+@media (max-width: 800px) { .join-banner { grid-template-columns: 1fr; } }

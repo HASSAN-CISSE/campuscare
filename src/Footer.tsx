@@ -1,0 +1,91 @@
+
+import "./Footer.css";
+
+function Footer() {
+  return (
+    <footer className="footer">
+
+      <div className="footer-container">
+
+        {/* Brand */}
+        <div className="footer-brand">
+          <h2>CampusCare</h2>
+
+          <p>
+            Building healthier student communities
+            through health education, wellness
+            activities and meaningful engagement.
+          </p>
+
+          <div className="footer-socials">
+            <a href="#">◎</a>
+            <a href="#">f</a>
+            <a href="#">𝕏</a>
+            <a href="#">in</a>
+            <a href="#">▶</a>
+          </div>
+        </div>
+
+        {/* Explore */}
+        <div className="footer-column">
+          <h3>Explore</h3>
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#health-club">Health Club</a>
+          <a href="#health-education">Health Education</a>
+          <a href="#events">Events</a>
+        </div>
+
+        {/* Communities */}
+        <div className="footer-column">
+          <h3>Communities</h3>
+          <a href="#unilorin">UNILORIN</a>
+          <a href="#kwasu">KWASU</a>
+          <a href="#oau">OAU</a>
+        </div>
+
+        {/* Get involved */}
+        <div className="footer-column">
+          <h3>Get Involved</h3>
+          <a href="#join">Become a Member</a>
+          <a href="#volunteer">Volunteer / Ambassador</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+
+        {/* Newsletter */}
+        <div className="footer-newsletter">
+          <h3>Stay Updated</h3>
+
+          <p>
+            Get CampusCare news, events
+            and opportunities.
+          </p>
+
+          <form>
+            <input
+              type="email"
+              placeholder="Enter your email"
+              required
+            />
+            <button type="submit">➜</button>
+          </form>
+        </div>
+
+      </div>
+
+      {/* Bottom footer */}
+      <div className="footer-bottom">
+        <p>© 2026 CampusCare. All rights reserved.</p>
+
+        <div>
+          <a href="#privacy">Privacy Policy</a>
+          <span>|</span>
+          <a href="#terms">Terms of Service</a>
+        </div>
+      </div>
+
+    </footer>
+  );
+}
+
+export default Footer;

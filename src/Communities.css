@@ -1,0 +1,13 @@
+.communities { display: grid; grid-template-columns: 1fr 2.6fr; gap: 28px; align-items: center; padding: 40px 5%; text-align: left; color: #06331c; }
+.communities h2 { font-size: 34px; line-height: 1.15; margin: 14px 0; color: #06331c; }
+.communities-tag { display: inline-block; padding: 6px 14px; border-radius: 99px; background: #e3f5dc; font-weight: 700; font-size: 13px; }
+.communities-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.communities article { overflow: hidden; border-radius: 16px; background: white; box-shadow: 0 8px 20px #06331c1a; }
+.communities img { display: block; width: 100%; }
+.communities article > div { padding: 14px; }
+.communities h3 { margin: 0; font-size: 20px; }
+.communities article p { margin: 4px 0 12px; font-size: 14px; }
+.communities-bottom { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+.communities-bottom span { display: flex; align-items: center; gap: 6px; }
+.communities-bottom a { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #06601a; color: white; }
+@media (max-width: 800px) { .communities { grid-template-columns: 1fr; } }

@@ -1,0 +1,12 @@
+.team { padding: 40px 5%; text-align: left; background: #fbfdfa; color: #06331c; }
+.team-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+.team h2 { font-size: 36px; line-height: 1.15; margin: 14px 0; color: #06331c; }
+.team-head p { max-width: 440px; line-height: 1.6; }
+.team-head a { display: flex; align-items: center; gap: 8px; padding: 10px 20px; border: 1px solid #08780f; border-radius: 99px; color: #06331c; font-weight: 700; text-decoration: none; }
+.team-tag { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 99px; background: #e3f5dc; font-weight: 700; font-size: 13px; }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-top: 24px; }
+.team article { overflow: hidden; border-radius: 16px; background: white; box-shadow: 0 8px 20px #06331c1a; }
+.team img { display: block; width: 100%; }
+.team article div { padding: 14px; }
+.team h3 { font-size: 16px; margin: 0 0 6px; min-height: 40px; }
+.team article p { margin: 0 0 12px; }
