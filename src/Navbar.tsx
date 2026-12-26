@@ -43,7 +43,7 @@ export default function Navbar({ darkMode, onToggle }: Props) {
       <div className="cc-actions">
         <button aria-label="Change theme" onClick={onToggle}>{darkMode ? "☀️" : "🌙"}</button>
         <a href="#login" className="cc-login">Log in</a>
-        <a href="https://whatsapp.com/channel/0029Vb9zyXXLo4hXc5r77Z3B" target="_blank" rel="noopener noreferrer" className="cc-join">
+        <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="cc-join">
           Join CampusCare →
         </a>
       </div>
