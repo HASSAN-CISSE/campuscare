@@ -9,6 +9,8 @@ import Communities from "./Communities";
 import Join from "./Join";
 import Footer from "./Footer";
 import Login from "./Login";
+import Signup from "./Signup";
+import Reset from "./Reset";
 import Dashboard from "./Dashbboard";
 import "./App.css";
 
@@ -27,12 +29,14 @@ export default function App() {
   }, [darkMode]);
 
   useEffect(() => {
-    if (["#join", "#login", "#dashboard"].includes(page)) window.scrollTo(0, 0);
+    if (["#join", "#login", "#signup", "#reset", "#dashboard"].includes(page)) window.scrollTo(0, 0);
     else document.getElementById(page.slice(1))?.scrollIntoView({ behavior: "smooth" });
   }, [page]);
 
   if (page === "#join") return <Join />;
   if (page === "#login") return <Login />;
+  if (page === "#signup") return <Signup />;
+  if (page === "#reset") return <Reset />;
   if (page === "#dashboard") return <Dashboard />;
 
   return (
@@ -44,6 +48,7 @@ export default function App() {
       <div id="team"><Team /></div>
       <div id="events"><Events /></div>
       <div id="communities"><Communities /></div>
+      <div id="join"><Join /></div>
       <Footer />
     </>
   );

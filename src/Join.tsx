@@ -14,7 +14,7 @@ function Join() {
           <li><Heart /> Learn, stay active and live healthier</li>
           <li><Award /> Gain recognition and make an impact</li>
         </ul>
-        <a href="#join">Join CampusCare Now <ArrowRight size={18} /></a>
+        <a href="#signup">Join CampusCare Now <ArrowRight size={18} /></a>
       </div>
     </section>
   );
